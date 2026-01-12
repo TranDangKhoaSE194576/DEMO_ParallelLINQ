@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35931.197
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DEMO_PLINQ_1", "DEMO_PLINQ_1\DEMO_PLINQ_1.csproj", "{EE394E2C-EE2C-4DD5-A6EA-2A73C3BCEADA}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DEMO_PLINQ_2", "DEMO_PLINQ_2\DEMO_PLINQ_2.csproj", "{84B27416-DD70-4195-8CD5-257C99E40420}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{EE394E2C-EE2C-4DD5-A6EA-2A73C3BCEADA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EE394E2C-EE2C-4DD5-A6EA-2A73C3BCEADA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EE394E2C-EE2C-4DD5-A6EA-2A73C3BCEADA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EE394E2C-EE2C-4DD5-A6EA-2A73C3BCEADA}.Release|Any CPU.Build.0 = Release|Any CPU
+		{84B27416-DD70-4195-8CD5-257C99E40420}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{84B27416-DD70-4195-8CD5-257C99E40420}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{84B27416-DD70-4195-8CD5-257C99E40420}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{84B27416-DD70-4195-8CD5-257C99E40420}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {4DA34AA2-D0FD-48F3-880E-A247FB90BA85}
+	EndGlobalSection
+EndGlobal
